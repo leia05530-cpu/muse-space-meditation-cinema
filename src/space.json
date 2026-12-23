@@ -1,0 +1,8 @@
+{
+  "description": "冥想静心呼吸、影院氛围选片胶片转盘",
+  "entry": "client/dist/index.html",
+  "name": "冥想影院选片",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "meditation-cinema"
+}

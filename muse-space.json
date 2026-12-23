@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "冥想影院选片",
+  "version": "1.0.0",
+  "category": "健康",
+  "tags": [
+    "冥想",
+    "呼吸",
+    "选片"
+  ],
+  "summary": "先呼吸静心，再转胶片选今晚的电影",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
